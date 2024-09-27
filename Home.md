@@ -1,4 +1,4 @@
-Welcome to the Demande-document-SUPMTI-Oujda wiki!
+
 Login Page:
 https://portail.supmtioujda.ma/
 
